@@ -1,15 +1,15 @@
 {
-  "generatedAt": "05-Dec-2026 10:06 AM IST",
+  "generatedAt": "06-Dec-2026 09:39 AM IST",
   "today": {
-    "date": "2026-12-05",
-    "stocks": []
-  },
-  "tomorrow": {
     "date": "2026-12-06",
     "stocks": []
   },
-  "dayAfter": {
+  "tomorrow": {
     "date": "2026-12-07",
+    "stocks": []
+  },
+  "dayAfter": {
+    "date": "2026-12-08",
     "stocks": []
   }
 }
