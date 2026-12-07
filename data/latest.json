@@ -1,15 +1,25 @@
 {
-  "generatedAt": "06-Dec-2026 09:39 AM IST",
+  "generatedAt": "07-Dec-2026 09:54 AM IST",
   "today": {
-    "date": "2026-12-06",
-    "stocks": []
-  },
-  "tomorrow": {
     "date": "2026-12-07",
     "stocks": []
   },
-  "dayAfter": {
+  "tomorrow": {
     "date": "2026-12-08",
     "stocks": []
+  },
+  "dayAfter": {
+    "date": "2026-12-09",
+    "stocks": [
+      {
+        "symbol": "STEELCITY",
+        "company": "Steel City Securities Limited",
+        "dividend": 1.0,
+        "exDate": "2026-12-09",
+        "subject": "Interim Dividend - Re 1 Per Share",
+        "lastPrice": 88.28,
+        "previousDayVolume": 13848
+      }
+    ]
   }
 }
