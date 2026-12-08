@@ -1,14 +1,10 @@
 {
-  "generatedAt": "07-Dec-2026 09:54 AM IST",
+  "generatedAt": "08-Dec-2026 01:56 PM IST",
   "today": {
-    "date": "2026-12-07",
-    "stocks": []
-  },
-  "tomorrow": {
     "date": "2026-12-08",
     "stocks": []
   },
-  "dayAfter": {
+  "tomorrow": {
     "date": "2026-12-09",
     "stocks": [
       {
@@ -17,9 +13,13 @@
         "dividend": 1.0,
         "exDate": "2026-12-09",
         "subject": "Interim Dividend - Re 1 Per Share",
-        "lastPrice": 88.28,
-        "previousDayVolume": 13848
+        "lastPrice": 86.5,
+        "previousDayVolume": 20362
       }
     ]
+  },
+  "dayAfter": {
+    "date": "2026-12-10",
+    "stocks": []
   }
 }
