@@ -1,24 +1,10 @@
 {
-  "generatedAt": "09-Dec-2026 01:18 PM IST",
+  "generatedAt": "10-Dec-2026 04:54 PM IST",
   "today": {
-    "date": "2026-12-09",
-    "stocks": [
-      {
-        "symbol": "STEELCITY",
-        "company": "Steel City Securities Limited",
-        "dividend": 1.0,
-        "exDate": "2026-12-09",
-        "subject": "Interim Dividend - Re 1 Per Share",
-        "lastPrice": 85.59,
-        "previousDayVolume": 13306
-      }
-    ]
-  },
-  "tomorrow": {
     "date": "2026-12-10",
     "stocks": []
   },
-  "dayAfter": {
+  "tomorrow": {
     "date": "2026-12-11",
     "stocks": [
       {
@@ -27,9 +13,22 @@
         "dividend": 1.25,
         "exDate": "2026-12-11",
         "subject": "Interim Dividend - Rs 1.25 Per Share",
-        "lastPrice": 399,
-        "previousDayVolume": 1042124
+        "lastPrice": 394.55,
+        "previousDayVolume": 2026180
+      },
+      {
+        "symbol": "MLKFOOD",
+        "company": "Milkfood Limited",
+        "dividend": 1.25,
+        "exDate": "2026-12-11",
+        "subject": "Interim Dividend - Rs 1.25 Per Share",
+        "lastPrice": 126.2,
+        "previousDayVolume": 102444
       }
     ]
+  },
+  "dayAfter": {
+    "date": "2026-12-12",
+    "stocks": []
   }
 }
