@@ -1,34 +1,15 @@
 {
-  "generatedAt": "11-Dec-2026 05:42 PM IST",
+  "generatedAt": "12-Dec-2026 05:54 PM IST",
   "today": {
-    "date": "2026-12-11",
-    "stocks": [
-      {
-        "symbol": "PATANJALI",
-        "company": "Patanjali Foods Limited",
-        "dividend": 1.25,
-        "exDate": "2026-12-11",
-        "subject": "Interim Dividend - Rs 1.25 Per Share",
-        "lastPrice": 333.5,
-        "previousDayVolume": 17620224
-      },
-      {
-        "symbol": "MLKFOOD",
-        "company": "Milkfood Limited",
-        "dividend": 1.25,
-        "exDate": "2026-12-11",
-        "subject": "Interim Dividend - Rs 1.25 Per Share",
-        "lastPrice": null,
-        "previousDayVolume": null
-      }
-    ]
-  },
-  "tomorrow": {
     "date": "2026-12-12",
     "stocks": []
   },
-  "dayAfter": {
+  "tomorrow": {
     "date": "2026-12-13",
+    "stocks": []
+  },
+  "dayAfter": {
+    "date": "2026-12-14",
     "stocks": []
   }
 }
