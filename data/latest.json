@@ -1,25 +1,15 @@
 {
-  "generatedAt": "22-Dec-2026 09:32 AM IST",
+  "generatedAt": "23-Dec-2026 08:59 AM IST",
   "today": {
-    "date": "2026-12-22",
-    "stocks": [
-      {
-        "symbol": "GAIL",
-        "company": "GAIL (India) Limited",
-        "dividend": 5.0,
-        "exDate": "2026-12-22",
-        "subject": "Interim Dividend - Rs 5 Per Share",
-        "lastPrice": 180.2,
-        "previousDayVolume": 1217570
-      }
-    ]
-  },
-  "tomorrow": {
     "date": "2026-12-23",
     "stocks": []
   },
-  "dayAfter": {
+  "tomorrow": {
     "date": "2026-12-24",
+    "stocks": []
+  },
+  "dayAfter": {
+    "date": "2026-12-25",
     "stocks": []
   }
 }
