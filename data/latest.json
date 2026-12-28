@@ -1,14 +1,10 @@
 {
-  "generatedAt": "27-Dec-2026 08:13 AM IST",
+  "generatedAt": "28-Dec-2026 08:34 AM IST",
   "today": {
-    "date": "2026-12-27",
-    "stocks": []
-  },
-  "tomorrow": {
     "date": "2026-12-28",
     "stocks": []
   },
-  "dayAfter": {
+  "tomorrow": {
     "date": "2026-12-29",
     "stocks": [
       {
@@ -19,6 +15,20 @@
         "subject": "Interim Dividend - Rs 8.50 Per Share",
         "lastPrice": 757.45,
         "previousDayVolume": 91533
+      }
+    ]
+  },
+  "dayAfter": {
+    "date": "2026-12-30",
+    "stocks": [
+      {
+        "symbol": "IOC",
+        "company": "Indian Oil Corporation Limited",
+        "dividend": 3.0,
+        "exDate": "2026-12-30",
+        "subject": "Interim Dividend - Rs 3 Per Share",
+        "lastPrice": 146.69,
+        "previousDayVolume": 8779929
       }
     ]
   }
