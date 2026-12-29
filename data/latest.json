@@ -1,10 +1,6 @@
 {
-  "generatedAt": "28-Dec-2026 08:34 AM IST",
+  "generatedAt": "29-Dec-2026 10:17 AM IST",
   "today": {
-    "date": "2026-12-28",
-    "stocks": []
-  },
-  "tomorrow": {
     "date": "2026-12-29",
     "stocks": [
       {
@@ -13,12 +9,12 @@
         "dividend": 8.5,
         "exDate": "2026-12-29",
         "subject": "Interim Dividend - Rs 8.50 Per Share",
-        "lastPrice": 757.45,
-        "previousDayVolume": 91533
+        "lastPrice": 753.5,
+        "previousDayVolume": 71278
       }
     ]
   },
-  "dayAfter": {
+  "tomorrow": {
     "date": "2026-12-30",
     "stocks": [
       {
@@ -27,8 +23,31 @@
         "dividend": 3.0,
         "exDate": "2026-12-30",
         "subject": "Interim Dividend - Rs 3 Per Share",
-        "lastPrice": 146.69,
-        "previousDayVolume": 8779929
+        "lastPrice": 147.24,
+        "previousDayVolume": 3006334
+      }
+    ]
+  },
+  "dayAfter": {
+    "date": "2026-12-31",
+    "stocks": [
+      {
+        "symbol": "IRCON",
+        "company": "Ircon International Limited",
+        "dividend": 2.0,
+        "exDate": "2026-12-31",
+        "subject": "Interim Dividend - Rs 2 Per Share",
+        "lastPrice": 106,
+        "previousDayVolume": 686490
+      },
+      {
+        "symbol": "RVNL",
+        "company": "Rail Vikas Nigam Limited",
+        "dividend": 1.0,
+        "exDate": "2026-12-31",
+        "subject": "Interim Dividend - Re 1 Per Share",
+        "lastPrice": 181.48,
+        "previousDayVolume": 2538390
       }
     ]
   }
