@@ -1,20 +1,6 @@
 {
-  "generatedAt": "29-Dec-2026 10:17 AM IST",
+  "generatedAt": "30-Dec-2026 09:07 AM IST",
   "today": {
-    "date": "2026-12-29",
-    "stocks": [
-      {
-        "symbol": "CANFINHOME",
-        "company": "Can Fin Homes Limited",
-        "dividend": 8.5,
-        "exDate": "2026-12-29",
-        "subject": "Interim Dividend - Rs 8.50 Per Share",
-        "lastPrice": 753.5,
-        "previousDayVolume": 71278
-      }
-    ]
-  },
-  "tomorrow": {
     "date": "2026-12-30",
     "stocks": [
       {
@@ -23,12 +9,12 @@
         "dividend": 3.0,
         "exDate": "2026-12-30",
         "subject": "Interim Dividend - Rs 3 Per Share",
-        "lastPrice": 147.24,
-        "previousDayVolume": 3006334
+        "lastPrice": 144.1,
+        "previousDayVolume": 0
       }
     ]
   },
-  "dayAfter": {
+  "tomorrow": {
     "date": "2026-12-31",
     "stocks": [
       {
@@ -37,8 +23,8 @@
         "dividend": 2.0,
         "exDate": "2026-12-31",
         "subject": "Interim Dividend - Rs 2 Per Share",
-        "lastPrice": 106,
-        "previousDayVolume": 686490
+        "lastPrice": 106.4,
+        "previousDayVolume": 0
       },
       {
         "symbol": "RVNL",
@@ -46,9 +32,13 @@
         "dividend": 1.0,
         "exDate": "2026-12-31",
         "subject": "Interim Dividend - Re 1 Per Share",
-        "lastPrice": 181.48,
-        "previousDayVolume": 2538390
+        "lastPrice": 180.12,
+        "previousDayVolume": 0
       }
     ]
+  },
+  "dayAfter": {
+    "date": "2027-01-01",
+    "stocks": []
   }
 }
